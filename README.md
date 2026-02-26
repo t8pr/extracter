@@ -12,7 +12,7 @@
 <hr>
 
 <h2>&#x2756; Overview</h2>
-<p><b>#Abo7amdan</b> is a highly efficient command-line interface (CLI) tool engineered for developers, security researchers, and data analysts. It provides rapid, automated extraction of fully qualified URLs and absolute paths (<code>href</code> and <code>src</code> attributes) from target web environments. The tool operates in a continuous loop, allowing for uninterrupted reconnaissance and data gathering.</p>
+<p><b>#Extractor</b> is a highly efficient command-line interface (CLI) tool engineered for developers, security researchers, and data analysts. It provides rapid, automated extraction of fully qualified URLs and absolute paths (<code>href</code> and <code>src</code> attributes) from target web environments. The tool operates in a continuous loop, allowing for uninterrupted reconnaissance and data gathering.</p>
 
 <h2>&#x2756; Core Capabilities</h2>
 <ul>
